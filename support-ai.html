@@ -48,7 +48,27 @@
 			catch (e) { document.documentElement.classList.add("pg-locked"); }
 		</script>
 
-	</head>
+	<style>
+.dsg-chart text{fill:#1b1d21}
+.dsg-chart .dsg-h{font-size:54px;font-weight:700;letter-spacing:-.5px}
+.dsg-chart .dsg-h2{font-size:46px;font-weight:700;letter-spacing:-.5px}
+.dsg-chart .dsg-s,.dsg-chart .dsg-cap{font-size:26px;fill:#5b6270}
+.dsg-chart .dsg-lbl{font-size:30px}
+.dsg-chart .dsg-lbl.dsg-top{font-weight:700}
+.dsg-chart .dsg-num{font-size:30px;fill:#5b6270}
+.dsg-chart .dsg-num.dsg-top{fill:#0076ce;font-weight:700}
+.dsg-chart .dsg-big{font-size:64px;font-weight:700;fill:#0076ce}
+.dsg-chart.js-anim .dsg-fade{opacity:0}
+.dsg-chart.js-anim .dsg-bar{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0)}
+.dsg-chart.js-anim .dsg-seg{stroke-dashoffset:var(--len)}
+.dsg-chart.js-anim.on .dsg-fade{animation:dsgFade .5s ease forwards}
+.dsg-chart.js-anim.on .dsg-bar{animation:dsgGrow .9s cubic-bezier(.2,.8,.2,1) forwards}
+.dsg-chart.js-anim.on .dsg-seg{animation-name:dsgDraw;animation-timing-function:cubic-bezier(.3,.7,.3,1);animation-fill-mode:forwards}
+@keyframes dsgFade{to{opacity:1}}
+@keyframes dsgGrow{to{transform:scaleX(1)}}
+@keyframes dsgDraw{to{stroke-dashoffset:0}}
+</style>
+</head>
 
 	
 	<!-- ===========
@@ -401,10 +421,16 @@
 										<figure class="tt-blog-post-image">
 											<div class="tt-gallery-image-wrap anim-zoomin">
 											<a href="assets/img/portfolio/single-project/project-7/Workshop_team.png" class="tt-bpi-link lg-trigger" data-exthumbnail="assets/img/portfolio/single-project/project-7/Workshop_team.png" data-cursor="View">
-												<img class="tt-lazy" src="assets/img/portfolio/single-project/project-7/Workshop_team.png" data-src="assets/img/portfolio/single-project/project-7/Workshop_team.png" alt="Workshop board: what works, what does not work and how the team can help">
+												<svg class="dsg-chart" viewBox="0 0 1600 830" role="img" aria-labelledby="vt-t vt-d" style="width:100%; height:auto; display:block; font-family:'Poppins',sans-serif">
+<title id="vt-t">Support was the team's #1 request</title><desc id="vt-d">Workshop votes: Support 5, Standards 4, Cross-team work 3, Tool operations 2, Tools 1</desc>
+<rect width="1600" height="830" fill="#f2f3f5"/>
+<text x="120" y="165" class="dsg-h dsg-fade">Support was the team's #1 request</text>
+<text x="120" y="222" class="dsg-s dsg-fade" style="animation-delay:.15s">Workshop votes: where should we help first?</text>
+<text x="120" y="333" class="dsg-lbl dsg-top">Support</text><rect class="dsg-bar" x="440" y="300" width="860" height="48" rx="8" fill="#0076ce" style="animation-delay:0.93s"/><text x="1480" y="334" text-anchor="end" class="dsg-num dsg-fade dsg-top" style="animation-delay:1.53s">5 votes</text><text x="120" y="419" class="dsg-lbl">Standards</text><rect class="dsg-bar" x="440" y="386" width="688" height="48" rx="8" fill="#cdd2da" style="animation-delay:0.81s"/><text x="1480" y="420" text-anchor="end" class="dsg-num dsg-fade" style="animation-delay:1.41s">4</text><text x="120" y="505" class="dsg-lbl">Cross-team work</text><rect class="dsg-bar" x="440" y="472" width="516" height="48" rx="8" fill="#cdd2da" style="animation-delay:0.69s"/><text x="1480" y="506" text-anchor="end" class="dsg-num dsg-fade" style="animation-delay:1.29s">3</text><text x="120" y="591" class="dsg-lbl">Tool operations</text><rect class="dsg-bar" x="440" y="558" width="344" height="48" rx="8" fill="#cdd2da" style="animation-delay:0.57s"/><text x="1480" y="592" text-anchor="end" class="dsg-num dsg-fade" style="animation-delay:1.17s">2</text><text x="120" y="677" class="dsg-lbl">Tools</text><rect class="dsg-bar" x="440" y="644" width="172" height="48" rx="8" fill="#cdd2da" style="animation-delay:0.45s"/><text x="1480" y="678" text-anchor="end" class="dsg-num dsg-fade" style="animation-delay:1.05s">1</text>
+</svg>
 											</a></div>
 											<figcaption class="tt-bpi-caption">
-												Support Workshop with the team
+												Team workshop votes
 											</figcaption>
 										</figure><br><br>
 										<!-- End post image -->
@@ -485,7 +511,7 @@
 
 													<!-- Begin tt-Gallery item
 													=========================== -->
-													<a href="assets/img/portfolio/single-project/project-3/Group 7.png" class="tt-gallery-item lg-trigger" data-cursor="View">
+													<a href="assets/img/portfolio/single-project/project-7/Research_support.png" class="tt-gallery-item lg-trigger" data-cursor="View">
 														<div class="tt-gallery-item-inner">
 															<div class="tt-gallery-image-wrap anim-zoomin">
 																<figure class="tt-gallery-image ttgr-height">
@@ -510,7 +536,7 @@
 
 													<!-- Begin tt-Gallery item 
 													=========================== -->
-													<a href="assets/img/portfolio/single-project/project-3/Group 8.png" class="tt-gallery-item lg-trigger" data-cursor="View">
+													<a href="assets/img/portfolio/single-project/project-7/Support_sources.png" class="tt-gallery-item lg-trigger" data-cursor="View">
 														<div class="tt-gallery-item-inner">
 															<div class="tt-gallery-image-wrap anim-zoomin">
 																<figure class="tt-gallery-image ttgr-height">
@@ -585,7 +611,7 @@
 												<img class="tt-lazy" src="assets/img/portfolio/single-project/project-7/Support_map.png" data-src="assets/img/portfolio/single-project/project-7/Support_map.png" alt="Map of the current support process, from a user request to its resolution">
 											</a></div>
 											<figcaption class="tt-bpi-caption">
-												User Value Scale of features
+												Current support process
 											</figcaption>
 										</figure>
 										<!-- End post image -->
@@ -862,11 +888,20 @@
 										<ul>
 											<li><strong style="color: white; font-weight: 400;">The AI suggests, people decide.</strong> The assistant answers questions and points to the right guidelines, but it never acts on its own. People always decide what to do with an answer.</li>
 											<li><strong style="color: white; font-weight: 400;">Answers people can check.</strong> Each answer shows where it comes from, so users can compare it with the official documentation instead of trusting it blindly.</li>
-											<li><strong style="color: white; font-weight: 400;">Feedback on every answer.</strong> Users can rate whether an answer helped. This shows us which answers to improve and which content is missing.</li>
+											<li><strong style="color: white; font-weight: 400;">Easy to retry or reuse.</strong> Users can copy an answer or regenerate it when it isn't helpful.</li>
+											<li><strong style="color: white; font-weight: 400;">Feedback on every answer.</strong> In the next version of the design, I added thumbs up and down to each answer, so we can see which answers to improve and which content is missing.</li>
 											<li><strong style="color: white; font-weight: 400;">A clear way to a person.</strong> When the AI can't help, users can post in the support Teams channel or report a bug in Jira with one click. The AI can also draft a feedback form message from the conversation, which the user reviews and sends, so no one gets stuck.</li>
 										</ul>
 										<p>The assistant only answers questions. It doesn't take any action for the user, which kept the risk low for an MVP and gave people time to build trust in it.</p>
 										<br></div>
+										<figure class="tt-blog-post-image">
+											<div class="tt-gallery-image-wrap">
+												<video class="play-on-view" src="assets/img/portfolio/single-project/project-7/ai-support-demo.mp4" poster="assets/img/portfolio/single-project/project-7/ai-support-demo-poster.jpg" muted playsinline controls preload="metadata" style="width:100%; display:block;" aria-label="Animation of a user asking the AI support chat a question, rating the answer, reporting a bug in Jira and sending the AI-drafted feedback"></video>
+											</div>
+											<figcaption class="tt-bpi-caption">
+												AI support chat in use
+											</figcaption>
+										</figure><br>
 										<div class="anim-fadeinup">
 										<h3>Curating the Knowledge Base
 
@@ -893,7 +928,7 @@
 											<h6 style="color: white;">What we learned:</h6>
 											<ul>
 												<li>An AI assistant is only as good as its content. Testers judged the tool by the quality of its answers more than by the interface, so <strong style="color: white; font-weight: 400;">improving the knowledge base became our priority</strong>.</li>
-												<li>Rating answers gave us a simple, ongoing way to see where content was missing, instead of waiting for the next round of research.</li>
+												<li>That's why I added ratings to the design for the next version: they show where content is missing without waiting for the next round of research.</li>
 											</ul>
 										<br>
 											</div>
@@ -934,7 +969,7 @@
 
 										</h3></div>
 										<div class="anim-fadeinup text-gray">
-										<p>We also implemented Microsoft Teams Copilot to reduce back-and-forth. Support team members often had to ask for basic context (e.g., role, product, team), so we used Copilot to extract this from user messages automatically. It saved time, improved efficiency, and made early case handling smoother.
+										<p>I also proposed using Microsoft Teams Copilot to reduce back-and-forth. Support team members often had to ask for basic context (e.g., role, product, team), so we used Copilot to extract this from user messages automatically. It saved time, improved efficiency, and made early case handling smoother.
 										</p>
 
 
@@ -1090,6 +1125,23 @@
 
 
 
-	</body>
+	<script>
+(function(){
+	var items=document.querySelectorAll('video.play-on-view, svg.dsg-chart');
+	var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+	if(reduce || !('IntersectionObserver' in window)) return;
+	function countUp(el){ var n=+el.getAttribute('data-count'), t0=null; el.textContent='0%';
+		setTimeout(function(){ function step(ts){ if(!t0) t0=ts; var p=Math.min(1,(ts-t0)/1100); p=1-Math.pow(1-p,3);
+			el.textContent=Math.round(n*p)+'%'; if(p<1) requestAnimationFrame(step); } requestAnimationFrame(step); },450); }
+	var io=new IntersectionObserver(function(entries){
+		entries.forEach(function(e){ if(!e.isIntersecting) return; var el=e.target;
+			if(el.tagName.toLowerCase()==='video'){ var p=el.play(); if(p&&p.catch){p.catch(function(){});} }
+			else { el.classList.add('on'); el.querySelectorAll('[data-count]').forEach(countUp); }
+			io.unobserve(el); });
+	},{threshold:0.4});
+	items.forEach(function(el){ if(el.tagName.toLowerCase()!=='video') el.classList.add('js-anim'); io.observe(el); });
+})();
+</script>
+</body>
 
 </html>
